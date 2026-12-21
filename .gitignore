@@ -1,3 +1,13 @@
 
 # interspect runtime state, written by running agents and services
-**/.clavain/interspect/
+**/.clavain/interspect/*.db
+**/.clavain/interspect/*.db-shm
+**/.clavain/interspect/*.db-wal
+**/.clavain/interspect/*.collect.lock
+**/.clavain/interspect/*.tokens-cache.json
+**/.clavain/interspect/.git-lock
+**/.clavain/interspect/*-calibration.json
+**/.clavain/interspect/calibration-history/
+**/.clavain/interspect/microrouter-shadow.jsonl
+**/.clavain/interspect/consensus-trend.jsonl
+**/.clavain/interspect/.skill-scoring-last-run
